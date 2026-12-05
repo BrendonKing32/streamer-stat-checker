@@ -1,0 +1,30 @@
+{
+  "name": "streamer-stat-checker",
+  "version": "1.0.0",
+  "description": "Discord bot that shows on-demand stats for a YouTube live streamer",
+  "main": "src/index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "deploy-commands": "node --env-file-if-exists=.env src/deploy-commands.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrendonKing32/streamer-stat-checker.git"
+  },
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/BrendonKing32/streamer-stat-checker/issues"
+  },
+  "homepage": "https://github.com/BrendonKing32/streamer-stat-checker#readme",
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
